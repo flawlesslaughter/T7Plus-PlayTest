@@ -1,0 +1,16 @@
+{
+    "schema": 1,
+    "core": {
+        "version": "PlayTest 2",
+        "date": "2026-12-24",
+        "notes": "Same netcode as PlayTest 1. New: the updater, and it tells you when a new pre-release is out.\nOnline: lower input delay and up to 6 rollback frames, adjusted to your connection.\nOffline: one hidden frame of input delay is removed.\nNetcode problems? Turn on \"Original Online Netcode and Latency\" in T7+ Settings.",
+        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/playtest-2/T7Plus_PlayTest_2.zip",
+        "sha256": "f1c2fe33e448afbf4291bab492e8a1cfa829d7751ac09e358f25b514d27142d1",
+        "files": [
+            "t7plus.dll",
+            "T7PlusLauncher.exe",
+            "T7PlusUpdater.exe",
+            "t7plus_version.txt"
+        ]
+    }
+}
