@@ -11,9 +11,9 @@ Test builds of T7Plus. These are unfinished and may have bugs. For the official 
 
 For online testing, both players need the same build.
 
-The test build does not update itself. The latest version will be [here](https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/latest).
+To update, close Tekken 7 and run `T7PlusUpdater.exe`. T7Plus also tells you when a new test build is out. If you have PlayTest 1, download the zip again or just add the new `T7PlusUpdater.exe` and run it.
 
-To go back to the official version, replace the test build with the [official](https://github.com/flawlesslaughter/T7Plus/releases/latest) files.
+To go back to the official version, run `T7PlusUpdater.exe` and use the Official tab.
 
 ---
 
