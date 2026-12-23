@@ -11,7 +11,9 @@ Test builds of T7Plus. These are unfinished and may have bugs. For the official 
 
 For online testing, both players need the same build.
 
-To update, close Tekken 7 and run `T7PlusUpdater.exe`. T7Plus also tells you when a new test build is out. If you have PlayTest 1, download the zip again or just add the new `T7PlusUpdater.exe` and run it.
+To update, close Tekken 7 and run `T7PlusUpdater.exe`.  
+T7Plus tells you when a new test build is out.  
+If you have Playtest 1, download the zip again or just add the new `T7PlusUpdater.exe` and run it.
 
 To go back to the official version, run `T7PlusUpdater.exe` and use the Official tab.
 
