@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "PlayTest 2",
-        "date": "2026-12-24",
-        "notes": "Same netcode as PlayTest 1. New: the updater, and it tells you when a new pre-release is out.\nOnline: lower input delay and up to 6 rollback frames, adjusted to your connection.\nOffline: one hidden frame of input delay is removed.\nNetcode problems? Turn on \"Original Online Netcode and Latency\" in T7+ Settings.",
-        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/playtest-2/T7Plus_PlayTest_2.zip",
-        "sha256": "f1c2fe33e448afbf4291bab492e8a1cfa829d7751ac09e358f25b514d27142d1",
+        "version": "PlayTest v2.15.1",
+        "date": "2026-12-28",
+        "notes": "Fixed Practice staying on a black screen when it takes a long time to load.\nFixed Punish getting stuck on \"Waiting for the opponent to get up...\".\nPre-releases now have version numbers. Everything from PlayTest 2 is still in.",
+        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.1/T7Plus_PlayTest_v2.15.1.zip",
+        "sha256": "ef53fb32c4884e09179f531c0c3bd507e410d98c063a0b4a39e956e9a8df69fc",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
