@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "PlayTest v2.15.1",
-        "date": "2026-12-28",
-        "notes": "Fixed Practice staying on a black screen when it takes a long time to load.\nFixed Punish getting stuck on \"Waiting for the opponent to get up...\".\nPre-releases now have version numbers. Everything from PlayTest 2 is still in.",
-        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.1/T7Plus_PlayTest_v2.15.1.zip",
-        "sha256": "ef53fb32c4884e09179f531c0c3bd507e410d98c063a0b4a39e956e9a8df69fc",
+        "version": "PlayTest v2.15.2",
+        "date": "2026-12-29",
+        "notes": "New: unlock all customization items. You get asked the first time you open Customization, or use Unlock Customization in T7+ Settings.\nPaid DLC stays locked. It can't be undone, so back up your save first.\nEverything from PlayTest v2.15.1 is still in.",
+        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.2/T7Plus_PlayTest_v2.15.2.zip",
+        "sha256": "1366952551bf42c18fa12a63ade69e6a7c872d89c400cf3011434e854d4ecf0d",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
