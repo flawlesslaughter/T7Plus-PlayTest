@@ -44,5 +44,11 @@
             "date": "2026-12-23",
             "notes": "Online: lower input delay and up to 6 rollback frames, adjusted to your connection.\nOffline: one hidden frame of input delay is removed.\nAdded T7+ Settings > Original Online Netcode and Latency."
         }
-    ]
+    ],
+    "updater": {
+        "version": "3",
+        "notes": "Release notes are easier to read, with bullet points and bold headings.",
+        "url": "https://raw.githubusercontent.com/flawlesslaughter/T7Plus/meta/updater/T7PlusUpdater_3.zip",
+        "sha256": "a3800e17ba094627f444180d0b38a33fb70bb8227faa8700d6e59a75ca197f56"
+    }
 }
