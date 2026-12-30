@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "PlayTest v2.15.5",
+        "version": "PlayTest v2.15.6",
         "date": "2026-12-31",
-        "notes": "Replays restored\nEverything from PlayTest v2.15.4 is still in.",
-        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.5/T7Plus_PlayTest_v2.15.5.zip",
-        "sha256": "b030f6444b2a4f92797fbac30732a42e39bacae28f28c1ec34c3518e176e9982",
+        "notes": "New practice mode settings in T7+\nT7+ HUD Settings: Customize the T7+ prompts shown at the bottom of the screen.\nT7+ Practice Mode Binds: Change the bindings for the added practice mode functionality to what suits you best. Counter Hit Toggle, Guard All Toggle, Wall Resets, Swap Sides, Last Reset, Save State and Load States are now bindable in this menu.\nTekken 8 Save State Prompt added: Turn this on in the practice mode settings, if you prefer the T8 style save state prompt.\nFixed the weather changing on Abandoned Temple after loading a save state.\nEverything from PlayTest v2.15.5 is still in.",
+        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.6/T7Plus_PlayTest_v2.15.6.zip",
+        "sha256": "4bbda694957197bee05f1ac9a3649461a98c5ec24dee3295b31f6515d8180ed6",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
@@ -14,6 +14,11 @@
         ]
     },
     "history": [
+        {
+            "version": "PlayTest v2.15.6",
+            "date": "2026-12-31",
+            "notes": "New practice mode settings in T7+\nT7+ HUD Settings: Customize the T7+ prompts shown at the bottom of the screen.\nT7+ Practice Mode Binds: Change the bindings for the added practice mode functionality to what suits you best. Counter Hit Toggle, Guard All Toggle, Wall Resets, Swap Sides, Last Reset, Save State and Load States are now bindable in this menu.\nTekken 8 Save State Prompt added: Turn this on in the practice mode settings, if you prefer the T8 style save state prompt.\nFixed the weather changing on Abandoned Temple after loading a save state."
+        },
         {
             "version": "PlayTest v2.15.5",
             "date": "2026-12-31",
