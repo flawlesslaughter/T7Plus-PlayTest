@@ -1,11 +1,11 @@
 {
     "schema": 1,
     "core": {
-        "version": "PlayTest v2.15.3",
-        "date": "2026-12-29",
-        "notes": "Added version history to the updater.\nThe updater can now update itself.\nEverything from PlayTest v2.15.2 is still in.",
-        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.3/T7Plus_PlayTest_v2.15.3.zip",
-        "sha256": "8d6cf9035587e4ac727735e658c03c3bf3ea488fb3024d643e92f69587a6c89e",
+        "version": "PlayTest v2.15.4",
+        "date": "2026-12-30",
+        "notes": "Lobby: you can open Controller Setup with the pause button or from the Display menu.\nOnline rematch menu: post-game lobby options priority has been fixed. Return to Lobby now correctly takes the highest priority, and returns to the lobby faster than before.\nPunish: now works after moves that have higher pushback, including electric.\nPunishment fixes: If the second action was left on punish, reloading practice would prevent the practice dummy waking up correctly. This has been fixed, and punishment dialogues have been added to give context to functionality.\nEverything from PlayTest v2.15.3 is still in.",
+        "url": "https://github.com/flawlesslaughter/T7Plus-PlayTest/releases/download/v2.15.4/T7Plus_PlayTest_v2.15.4.zip",
+        "sha256": "b76ff2a68fbb5eca42d5dcaecb7a1438d739bab4bd041d8b64e32b2e0bed7693",
         "files": [
             "t7plus.dll",
             "T7PlusLauncher.exe",
@@ -14,6 +14,11 @@
         ]
     },
     "history": [
+        {
+            "version": "PlayTest v2.15.4",
+            "date": "2026-12-30",
+            "notes": "Lobby: you can open Controller Setup with the pause button or from the Display menu.\nOnline rematch menu: post-game lobby options priority has been fixed. Return to Lobby now correctly takes the highest priority, and returns to the lobby faster than before.\nPunish: now works after moves that have higher pushback, including electric.\nPunishment fixes: If the second action was left on punish, reloading practice would prevent the practice dummy waking up correctly. This has been fixed, and punishment dialogues have been added to give context to functionality."
+        },
         {
             "version": "PlayTest v2.15.3",
             "date": "2026-12-29",
